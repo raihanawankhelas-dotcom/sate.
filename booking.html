@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Booking - Rumah Sate Premium</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+
+    <header class="topbar">
+      <div class="brand-box">
+        <a href="index.html" class="brand-logo-link">
+          <div class="brand-logo">
+            <span>RUMAH<br>SATE</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="marquee-wrap">
+        <div class="marquee-track">
+          <span>SATE AYAM • SATE KAMBING • SATE PADANG • SATE TAICHAN • SATE KULIT • SATE MARANGGI •</span>
+          <span>SATE AYAM • SATE KAMBING • SATE PADANG • SATE TAICHAN • SATE KULIT • SATE MARANGGI •</span>
+        </div>
+      </div>
+
+      <button class="menu-badge" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main class="booking-section" id="booking">
+      <div class="section-heading">
+        <p class="section-kicker">RESERVASI</p>
+        <h3>Booking Meja</h3>
+      </div>
+
+      <!-- FORM -->
+      <form class="booking-form" id="bookingForm">
+
+        <div class="form-group">
+          <label for="name">Nama Lengkap</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="datetime">Tanggal & Waktu</label>
+          <input 
+            type="datetime-local" 
+            id="datetime" 
+            name="datetime" 
+            required
+            min="2026-01-01T00:00"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="people">Jumlah Orang</label>
+          <input type="number" id="people" name="people" min="1" max="20" required>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Catatan Tambahan</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Permintaan khusus, alergi, dll."></textarea>
+        </div>
+
+        <button type="submit" class="btn-whatsapp">
+          <span class="wa-icon">📱</span>
+          <span>Kirim Booking via WhatsApp</span>
+        </button>
+
+      </form>
+    </main>
+
+    <footer class="bottom-bar">
+      <div class="marquee-track reverse">
+        <span>RASA ASAP • BUMBU KHAS • DAGING EMPUK • MENU PREMIUM • BOOKING SEKARANG •</span>
+        <span>RASA ASAP • BUMBU KHAS • DAGING EMPUK • MENU PREMIUM • BOOKING SEKARANG •</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="side-drawer" id="drawer">
+    <div class="drawer-inner">
+      <button class="close-btn" id="closeDrawer">×</button>
+      <h2>RUMAH SATE</h2>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

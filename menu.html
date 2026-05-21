@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu - Rumah Sate Premium</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+
+    <header class="topbar">
+      <div class="brand-box">
+        <a href="index.html" class="brand-logo-link">
+          <div class="brand-logo">
+            <span>RUMAH<br>SATE</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="marquee-wrap">
+        <div class="marquee-track">
+          <span>SATE AYAM • SATE KAMBING • SATE PADANG • SATE TAICHAN • SATE KULIT • SATE MARANGGI •</span>
+          <span>SATE AYAM • SATE KAMBING • SATE PADANG • SATE TAICHAN • SATE KULIT • SATE MARANGGI •</span>
+        </div>
+      </div>
+
+      <button class="menu-badge" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="section-kicker">MENU UNGGULAN</p>
+        <h3>Pilihan Sate Favorit</h3>
+      </div>
+
+      <div class="menu-cards">
+
+        <!-- ITEM 1 -->
+        <article class="menu-card featured">
+          <img src="sate.avif" alt="Sate Ayam">
+          <div class="menu-card-body">
+            <h4>Sate Ayam</h4>
+            <p>Potongan ayam lembut dengan bumbu kacang klasik dan kecap pilihan.</p>
+            <div class="meta-row">
+              <span class="price">Rp35.000</span>
+              <a href="booking.html?menu=Sate Ayam" class="btn-order">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 2 -->
+        <article class="menu-card">
+          <img src="kambing.jpg" alt="Sate Kambing">
+          <div class="menu-card-body">
+            <h4>Sate Kambing</h4>
+            <p>Daging kambing pilihan dengan rempah kaya dan aroma bakaran khas.</p>
+            <div class="meta-row">
+              <span class="price">Rp45.000</span>
+              <a href="booking.html?menu=Sate Kambing" class="btn-order">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 3 -->
+        <article class="menu-card">
+          <img src="padang.jpg" alt="Sate Padang">
+          <div class="menu-card-body">
+            <h4>Sate Padang</h4>
+            <p>Kuah kental gurih pedas dengan cita rasa khas Padang yang kuat.</p>
+            <div class="meta-row">
+              <span class="price">Rp40.000</span>
+              <a href="booking.html?menu=Sate Padang" class="btn-order">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 4 -->
+        <article class="menu-card">
+          <img src="taichan.jpg" alt="Sate Taichan">
+          <div class="menu-card-body">
+            <h4>Sate Taichan</h4>
+            <p>Ringan, pedas, smoky, dengan sensasi jeruk nipis yang segar.</p>
+            <div class="meta-row">
+              <span class="price">Rp30.000</span>
+              <a href="booking.html?menu=Sate Taichan" class="btn-order">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 5 -->
+        <article class="menu-card">
+          <img src="kulit.jpg" alt="Sate Kulit">
+          <div class="menu-card-body">
+            <h4>Sate Kulit</h4>
+            <p>Kenyal, gurih, renyah, cocok untuk teman makan atau camilan.</p>
+            <div class="meta-row">
+              <span class="price">Rp25.000</span>
+              <a href="booking.html?menu=Sate Kulit" class="btn-order">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <footer class="bottom-bar">
+      <div class="marquee-track reverse">
+        <span>RASA ASAP • BUMBU KHAS • DAGING EMPUK • MENU PREMIUM • BOOKING SEKARANG •</span>
+        <span>RASA ASAP • BUMBU KHAS • DAGING EMPUK • MENU PREMIUM • BOOKING SEKARANG •</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="side-drawer" id="drawer">
+    <div class="drawer-inner">
+      <button class="close-btn" id="closeDrawer">✕</button>
+      <h2>RUMAH SATE</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
